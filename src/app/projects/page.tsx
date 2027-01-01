@@ -1,4 +1,6 @@
-import type { Metadata } from "next"
+import { JsonLd } from "@/components/seo/json-ld"
+import { pageMetadata, projectsTitle, projectsDescription } from "@/lib/seo"
+import { projectsSchema } from "@/lib/structured-data"
 import Link from "next/link"
 import { ArrowLeft } from "lucide-react"
 import { Navbar } from "@/components/layout/navbar"
@@ -6,14 +8,16 @@ import { Footer } from "@/components/layout/footer"
 import { Container } from "@/components/layout/container"
 import { ProjectCatalog } from "@/components/projects/project-catalog"
 
-export const metadata: Metadata = {
-  title: "Projects",
-  description: "Explore Anup Dhakal's professional and academic projects in backend development, system integration, automation, and intelligent traffic management.",
-}
+export const metadata = pageMetadata({
+  title: projectsTitle,
+  description: projectsDescription,
+  path: "/projects/",
+})
 
 export default function ProjectsPage() {
   return (
     <>
+      <JsonLd data={projectsSchema()} />
       <Navbar />
       <main id="top" className="min-h-[70vh]">
         <Container className="py-12 sm:py-16">

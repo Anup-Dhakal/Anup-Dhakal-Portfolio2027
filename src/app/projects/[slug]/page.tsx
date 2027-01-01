@@ -1,4 +1,8 @@
 import type { Metadata } from "next"
+import { JsonLd } from "@/components/seo/json-ld"
+import { site } from "@/config/site"
+import { pageMetadata, projectPath } from "@/lib/seo"
+import { projectSchema } from "@/lib/structured-data"
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import { ArrowLeft, ArrowUpRight } from "lucide-react"
@@ -25,8 +29,12 @@ export async function generateMetadata({ params }: ProjectPageProps): Promise<Me
   const { slug } = await params
   const project = getProject(slug)
   return project
-    ? { title: project.name, description: project.description }
-    : { title: "Project not found" }
+    ? pageMetadata({
+        title: `${project.name} | ${site.name}`,
+        description: project.description,
+        path: projectPath(project.slug),
+      })
+    : { title: "Project not found", robots: { index: false, follow: false } }
 }
 
 export default async function ProjectPage({ params }: ProjectPageProps) {
@@ -40,6 +48,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
 
   return (
     <>
+      <JsonLd data={projectSchema(project)} />
       <Navbar />
       <main id="top">
         <section className="border-b border-border bg-card">
