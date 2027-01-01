@@ -1,20 +1,28 @@
-import { Button } from "@/components/ui/button";
-import { ThemeToggle } from "@/components/theme-toggle";
+import { Navbar } from "@/components/layout/navbar"
+import { Footer } from "@/components/layout/footer"
+import { Hero } from "@/components/sections/hero"
+import { Projects } from "@/components/sections/projects"
+import { AboutExperience } from "@/components/sections/about-experience"
+import { Skills } from "@/components/sections/skills"
+import { Education } from "@/components/sections/education"
+import { Contact } from "@/components/sections/contact"
 
 export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center gap-6 bg-background px-6">
-      <ThemeToggle />
-
-      <h1 className="text-5xl font-bold tracking-tight">
-        Anup Dhakal
-      </h1>
-
-      <p className="text-lg text-muted-foreground">
-        Backend Developer & Computer Engineer
-      </p>
-
-      <Button>View Projects</Button>
-    </main>
-  );
+    <>
+      <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:left-5 focus:top-2 focus:z-[60] focus:bg-background focus:p-3 focus:text-primary">
+        Skip to content
+      </a>
+      <Navbar />
+      <main id="main-content">
+        <Hero />
+        <Projects />
+        <AboutExperience />
+        <Skills />
+        <Education />
+        <Contact />
+      </main>
+      <Footer />
+    </>
+  )
 }
