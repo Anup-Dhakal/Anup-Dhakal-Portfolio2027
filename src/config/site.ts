@@ -12,9 +12,9 @@ export const site = {
 } as const
 
 export const navigation = [
-  { label: "Projects", href: "#projects" },
-  { label: "About", href: "#about" },
-  { label: "Experience", href: "#experience" },
-  { label: "Expertise", href: "#skills" },
-  { label: "Contact", href: "#contact" },
+  { label: "Projects", href: "/projects/" },
+  { label: "About", href: "/#about" },
+  { label: "Experience", href: "/#experience" },
+  { label: "Expertise", href: "/#skills" },
+  { label: "Contact", href: "/#contact" },
 ] as const

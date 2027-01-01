@@ -22,7 +22,7 @@ export function Navbar() {
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur-md">
       <Container className="flex h-16 items-center justify-between gap-3">
-        <a href="#top" className="flex shrink-0 items-center gap-2.5 font-semibold" aria-label={site.name + ", home"}>
+        <a href="/#top" className="flex shrink-0 items-center gap-2.5 font-semibold" aria-label={site.name + ", home"}>
           <span className="grid size-8 place-items-center bg-primary font-mono text-sm font-semibold text-primary-foreground">
             AD.
           </span>
