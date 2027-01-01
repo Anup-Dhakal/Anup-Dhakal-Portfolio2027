@@ -121,7 +121,9 @@ export function ContactForm() {
 
   return (
     <form
-      onSubmit={handleSubmit(onSubmit, () => setFeedback(null))}
+      onSubmit={(event) => {
+        void handleSubmit(onSubmit, () => setFeedback(null))(event);
+      }}
       aria-busy={isSubmitting}
       noValidate
       className="min-w-0 border border-border bg-background p-5 sm:p-7"
