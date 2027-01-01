@@ -7,7 +7,7 @@ export function AboutExperience() {
       <Container className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
         <div id="about" className="scroll-mt-24">
           <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">About me.</h2>
-          <p className="mt-5 text-base leading-relaxed text-muted-foreground">I'm a Computer Engineering graduate and backend-focused developer based in Kathmandu, Nepal.</p>
+          <p className="mt-5 text-base leading-relaxed text-muted-foreground">I&apos;m a Computer Engineering graduate and backend-focused developer based in Kathmandu, Nepal.</p>
           <p className="mt-4 text-base leading-relaxed text-muted-foreground">I enjoy designing dependable systems, connecting services and turning business requirements into maintainable software. My experience spans API development, AI-assisted workflows, database design, testing and production deployment.</p>
         </div>
         <div id="experience" className="scroll-mt-24">
