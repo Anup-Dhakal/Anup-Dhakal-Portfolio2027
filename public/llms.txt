@@ -1,0 +1,32 @@
+# Anup Dhakal
+
+> Personal portfolio of Anup Dhakal, a computer engineer
+> and web developer based in Nepal, focused on backend
+> engineering, AI integration, workflow automation, and
+> production infrastructure.
+
+## Main pages
+
+- [Homepage](https://anupdhakal1.com.np/): Professional
+  introduction, technical expertise, experience,
+  education, and contact information.
+- [Projects](https://anupdhakal1.com.np/projects/):
+  Professional and academic project case studies.
+
+## Project case studies
+
+- [Inventory & Shipment Tracking](https://anupdhakal1.com.np/projects/inventory-shipment-tracking/):
+  Logistics, QR tracking, and AI-assisted workflows.
+- [Payment Gateway Integration](https://anupdhakal1.com.np/projects/payment-gateway-integration/):
+  Payment processing and backend integration.
+- [Flight Review Automation](https://anupdhakal1.com.np/projects/flight-review-automation/):
+  Flight data integration and automated review scheduling.
+- [SmartFlow](https://anupdhakal1.com.np/projects/smartflow/):
+  Computer vision-based vehicle tracking and traffic analysis.
+
+## Contact
+
+- [Contact](https://anupdhakal1.com.np/#contact)
+
+Professional case studies omit confidential employer
+and client information.

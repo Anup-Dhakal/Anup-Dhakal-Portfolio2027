@@ -2,6 +2,8 @@ import { Mail } from "lucide-react"
 import { Container } from "@/components/layout/container"
 import { ContactForm } from "@/components/contact/contact-form"
 import { site } from "@/config/site"
+import { SocialLinks } from "@/components/shared/social-links"
+
 
 export function Contact() {
   return (
@@ -21,10 +23,7 @@ export function Contact() {
             <Mail className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
             <span className="break-all">{site.email}</span>
           </a>
-          <div className="mt-4 flex flex-wrap gap-5 text-sm text-muted-foreground">
-            <a href={site.github} target="_blank" rel="noopener noreferrer" className="hover:text-primary">GitHub ↗</a>
-            <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="hover:text-primary">LinkedIn ↗</a>
-          </div>
+          <SocialLinks className="mt-6" />
         </div>
         <ContactForm />
       </Container>

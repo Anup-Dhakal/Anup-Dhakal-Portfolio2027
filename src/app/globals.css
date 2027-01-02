@@ -1,3 +1,4 @@
+
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
@@ -9,56 +10,46 @@
 ======================================== */
 
 @theme inline {
-  /* Typography */
   --font-sans: var(--font-ibm-sans);
   --font-mono: var(--font-ibm-mono);
   --font-heading: var(--font-ibm-sans);
 
-  /* Main colors */
   --color-background: var(--background);
   --color-foreground: var(--foreground);
 
-  /* Card */
   --color-card: var(--card);
   --color-card-foreground: var(--card-foreground);
 
-  /* Popover */
   --color-popover: var(--popover);
   --color-popover-foreground: var(--popover-foreground);
 
-  /* Primary */
   --color-primary: var(--primary);
   --color-primary-foreground: var(--primary-foreground);
 
-  /* Secondary */
   --color-secondary: var(--secondary);
   --color-secondary-foreground: var(--secondary-foreground);
 
-  /* Muted */
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
 
-  /* Accent */
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
 
-  /* Destructive */
   --color-destructive: var(--destructive);
   --color-destructive-foreground: var(--destructive-foreground);
 
-  /* Borders, inputs and focus */
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
 
-  /* Chart colors */
+  --color-navbar: var(--navbar);
+
   --color-chart-1: var(--chart-1);
   --color-chart-2: var(--chart-2);
   --color-chart-3: var(--chart-3);
   --color-chart-4: var(--chart-4);
   --color-chart-5: var(--chart-5);
 
-  /* Sidebar */
   --color-sidebar: var(--sidebar);
   --color-sidebar-foreground: var(--sidebar-foreground);
 
@@ -89,53 +80,59 @@
 :root {
   --radius: 0px;
 
-  --background: #f8fafc;
-  --foreground: #0f172a;
+  --background: #f4f6f5;
+  --foreground: #14211f;
 
   --card: #ffffff;
-  --card-foreground: #0f172a;
+  --card-foreground: #14211f;
 
   --popover: #ffffff;
-  --popover-foreground: #0f172a;
+  --popover-foreground: #14211f;
 
-  --primary: #0369a1;
+  --primary: #0b6b5d;
   --primary-foreground: #ffffff;
 
-  --secondary: #e2e8f0;
-  --secondary-foreground: #0f172a;
+  --secondary: #e4eae8;
+  --secondary-foreground: #14211f;
 
-  --muted: #f1f5f9;
-  --muted-foreground: #475569;
+  --muted: #ecf0ee;
+  --muted-foreground: #52625f;
 
-  --accent: #e0f2fe;
-  --accent-foreground: #075985;
+  --accent: #d7efe8;
+  --accent-foreground: #08524a;
 
-  --destructive: #dc2626;
+  --destructive: #b4232a;
   --destructive-foreground: #ffffff;
 
-  --border: #e2e8f0;
-  --input: #e2e8f0;
-  --ring: #0284c7;
+  --border: #d3dcd9;
+  --input: #758581;
+  --ring: #0b6b5d;
+
+  --navbar: #e5e9ec;
 
   /* Charts */
-  --chart-1: #0369a1;
-  --chart-2: #6366f1;
-  --chart-3: #0891b2;
-  --chart-4: #64748b;
-  --chart-5: #d97706;
+  --chart-1: #0b6b5d;
+  --chart-2: #c2620a;
+  --chart-3: #4f5bd5;
+  --chart-4: #b8336a;
+  --chart-5: #66756f;
 
   /* Sidebar */
-  --sidebar: #f8fafc;
-  --sidebar-foreground: #0f172a;
+  --sidebar: #ebefed;
+  --sidebar-foreground: #14211f;
 
-  --sidebar-primary: #0369a1;
+  --sidebar-primary: #0b6b5d;
   --sidebar-primary-foreground: #ffffff;
 
-  --sidebar-accent: #e0f2fe;
-  --sidebar-accent-foreground: #075985;
+  --sidebar-accent: #d7efe8;
+  --sidebar-accent-foreground: #08524a;
 
-  --sidebar-border: #e2e8f0;
-  --sidebar-ring: #0284c7;
+  --sidebar-border: #d3dcd9;
+  --sidebar-ring: #0b6b5d;
+
+  /* Hero glow */
+  --hero-glow-color: #0b6b5d;
+  --hero-glow-strength: 16%;
 }
 
 /* ========================================
@@ -143,53 +140,59 @@
 ======================================== */
 
 .dark {
-  --background: #0b1220;
-  --foreground: #f1f5f9;
+  --background: #0f1514;
+  --foreground: #e8efed;
 
-  --card: #172338;
-  --card-foreground: #f1f5f9;
+  --card: #161e1d;
+  --card-foreground: #e8efed;
 
-  --popover: #172338;
-  --popover-foreground: #f1f5f9;
+  --popover: #1b2523;
+  --popover-foreground: #e8efed;
 
-  --primary: #38bdf8;
-  --primary-foreground: #0b1220;
+  --primary: #4fd1b5;
+  --primary-foreground: #06201b;
 
-  --secondary: #1e293b;
-  --secondary-foreground: #f1f5f9;
+  --secondary: #222c2a;
+  --secondary-foreground: #e8efed;
 
-  --muted: #172338;
-  --muted-foreground: #a3b3c9;
+  --muted: #1d2625;
+  --muted-foreground: #9fb0ac;
 
-  --accent: #163c54;
-  --accent-foreground: #7dd3fc;
+  --accent: #17352f;
+  --accent-foreground: #9ce8d6;
 
-  --destructive: #f87171;
-  --destructive-foreground: #0b1220;
+  --destructive: #ff8a85;
+  --destructive-foreground: #2a0a09;
 
-  --border: #26354a;
-  --input: #26354a;
-  --ring: #38bdf8;
+  --border: #2c3836;
+  --input: #687a76;
+  --ring: #4fd1b5;
+
+  --navbar: #0a1118;
 
   /* Charts */
-  --chart-1: #38bdf8;
-  --chart-2: #818cf8;
-  --chart-3: #22d3ee;
-  --chart-4: #94a3b8;
-  --chart-5: #fbbf24;
+  --chart-1: #4fd1b5;
+  --chart-2: #f2a25c;
+  --chart-3: #98a2ff;
+  --chart-4: #f283b2;
+  --chart-5: #93a5a0;
 
   /* Sidebar */
-  --sidebar: #0b1220;
-  --sidebar-foreground: #f1f5f9;
+  --sidebar: #0b100f;
+  --sidebar-foreground: #e8efed;
 
-  --sidebar-primary: #38bdf8;
-  --sidebar-primary-foreground: #0b1220;
+  --sidebar-primary: #4fd1b5;
+  --sidebar-primary-foreground: #06201b;
 
-  --sidebar-accent: #163c54;
-  --sidebar-accent-foreground: #7dd3fc;
+  --sidebar-accent: #17352f;
+  --sidebar-accent-foreground: #9ce8d6;
 
-  --sidebar-border: #26354a;
-  --sidebar-ring: #38bdf8;
+  --sidebar-border: #24302e;
+  --sidebar-ring: #4fd1b5;
+
+  /* Hero glow */
+  --hero-glow-color: #4fd1b5;
+  --hero-glow-strength: 22%;
 }
 
 /* ========================================
@@ -230,11 +233,194 @@
 }
 
 /* ========================================
+   HERO BACKGROUND
+======================================== */
+
+.hero-backdrop {
+  --hero-pointer-x: 50%;
+  --hero-pointer-y: 50%;
+
+  /* Size of the mouse spotlight */
+  --hero-glow-radius: 180px;
+}
+
+/* Mobile and tablet:
+   keep text readable while revealing
+   the photograph towards the bottom. */
+
+.hero-photo-overlay {
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--background) 96%, transparent) 0%,
+    color-mix(in srgb, var(--background) 94%, transparent) 65%,
+    color-mix(in srgb, var(--background) 65%, transparent) 82%,
+    color-mix(in srgb, var(--background) 15%, transparent) 100%
+  );
+}
+
+/* Desktop:
+   text on the left, photograph on the right. */
+
+@media (min-width: 1024px) {
+  .hero-photo-overlay {
+    background: linear-gradient(
+      90deg,
+      var(--background) 0%,
+      color-mix(in srgb, var(--background) 97%, transparent) 25%,
+      color-mix(in srgb, var(--background) 93%, transparent) 47%,
+      color-mix(in srgb, var(--background) 75%, transparent) 56%,
+      color-mix(in srgb, var(--background) 25%, transparent) 76%,
+      transparent 100%
+    );
+  }
+}
+
+/* ========================================
+   INTERACTIVE CURSOR GLOW
+======================================== */
+
+.hero-cursor-glow,
+.hero-cursor-grid {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+}
+
+/* Soft circular illumination */
+
+.hero-cursor-glow {
+  background: radial-gradient(
+    circle var(--hero-glow-radius)
+      at var(--hero-pointer-x) var(--hero-pointer-y),
+
+    color-mix(
+      in srgb,
+      var(--hero-glow-color) var(--hero-glow-strength),
+      transparent
+    ) 0%,
+
+    color-mix(
+      in srgb,
+      var(--hero-glow-color) 8%,
+      transparent
+    ) 45%,
+
+    transparent 100%
+  );
+}
+
+/* Reveal brighter grid lines only
+   within the mouse spotlight radius. */
+
+.hero-cursor-grid {
+  -webkit-mask-image: radial-gradient(
+    circle var(--hero-glow-radius)
+      at var(--hero-pointer-x) var(--hero-pointer-y),
+    black 0%,
+    black 20%,
+    transparent 100%
+  );
+
+  mask-image: radial-gradient(
+    circle var(--hero-glow-radius)
+      at var(--hero-pointer-x) var(--hero-pointer-y),
+    black 0%,
+    black 20%,
+    transparent 100%
+  );
+
+  filter: drop-shadow(
+    0 0 5px var(--hero-glow-color)
+  );
+}
+
+/* Enable cursor interaction only for
+   devices that support precise hovering. */
+
+@media (hover: hover) and (pointer: fine)
+  and (prefers-reduced-motion: no-preference) {
+
+  .hero-cursor-glow,
+  .hero-cursor-grid {
+    transition: opacity 250ms ease;
+  }
+
+  .hero-backdrop[data-active="true"] .hero-cursor-glow,
+  .hero-backdrop[data-active="true"] .hero-cursor-grid {
+    opacity: 1;
+  }
+}
+
+/* ========================================
+   HERO ENTRANCE ANIMATION
+======================================== */
+
+@keyframes hero-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-enter {
+    animation:
+      hero-fade-up
+      520ms
+      cubic-bezier(0.22, 1, 0.36, 1)
+      var(--hero-enter-delay, 0ms)
+      both;
+  }
+}
+
+.hero-enter-1 {
+  --hero-enter-delay: 0ms;
+}
+
+.hero-enter-2 {
+  --hero-enter-delay: 80ms;
+}
+
+.hero-enter-3 {
+  --hero-enter-delay: 160ms;
+}
+
+.hero-enter-4 {
+  --hero-enter-delay: 240ms;
+}
+
+.hero-enter-5 {
+  --hero-enter-delay: 320ms;
+}
+
+.hero-enter-6 {
+  --hero-enter-delay: 400ms;
+}
+
+/* ========================================
    ACCESSIBILITY
 ======================================== */
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto !important;
+  }
+
+  .hero-enter {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .hero-cursor-glow,
+  .hero-cursor-grid {
+    opacity: 0 !important;
+    transition: none;
   }
 }
